@@ -14,4 +14,6 @@ some hacks mainly due to MAC :)
 
 // Use WiFiClientSecure class to create TLS connection
 `BearSSL::WiFiClientSecure client;`
+3. Error seen during implementation
+
  
