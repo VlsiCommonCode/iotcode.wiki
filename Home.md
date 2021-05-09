@@ -17,3 +17,7 @@ some hacks mainly due to MAC :)
 3. Error seen during implementation
 
  
+## 3. Capturing load cell data
+https://how2electronics.com/iot-weighing-scale-hx711-load-cell-esp8266/
+creating load balance
+https://tacunasystems.com/knowledge-base/how-to-build-digital-weighing-scale/
